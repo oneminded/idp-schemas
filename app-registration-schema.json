@@ -200,6 +200,10 @@
               "ApplicationGroup"
             ],
             "description": "Configures the groups claim issued in a user or OAuth 2.0 access token that the application expects. Valid values: None, SecurityGroup, All, ApplicationGroup."
+          },
+          "AppRoleAssignmentRequired": {
+            "type": "boolean",
+            "description": "Specifies whether users and applications need an assignment on the enterprise application (service principal) before they can sign in or get tokens. Assign users and groups before setting this to true: anyone without an assignment is blocked, and members of nested groups do not count as assigned. Without this property, the current value is not changed."
           }
         },
         "additionalProperties": false,
